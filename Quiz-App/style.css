@@ -1,0 +1,28 @@
+
+ @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+        
+        .btn-option:hover:not(.correct):not(.incorrect) {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-option.correct {
+            background-color: #10b981;
+            color: white;
+        }
+        
+        .btn-option.incorrect {
+            background-color: #ef4444;
+            color: white;
+        }
+        
+        .progress-bar {
+            transition: width 0.5s ease-out;
+        }
